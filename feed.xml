@@ -3,7 +3,35 @@
   <title>New citations of Yannik Mahlau</title>
   <link href="https://ymahlau.github.io/citations/"/>
   <id>https://ymahlau.github.io/citations/</id>
-  <updated>2026-11-06T08:38:27Z</updated>
+  <updated>2026-11-09T13:58:29Z</updated>
+  <entry>
+    <title>PROPEL: A Memory-Driven, Adaptive Vector-Flow-Field Router with Process-Aware Waveguide Generation for Large-Scale Photonic Integrated Circuits</title>
+    <link href="https://doi.org/10.1145/3862639"/>
+    <id>https://ymahlau.github.io/citations/#doi:10.1145/3862639</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>A. Abdur Rahman Akib, Eunso Shin, Jonathan Rogers, Jonathan Wierer, Stanley S. Cheung. ACM Transactions on Design Automation of Electronic Systems 2026. Cites: GDSFactory: An Open-Source Python Library for Chip Design and Simulation</summary>
+  </entry>
+  <entry>
+    <title>Inverse design of large-scale freeform meta-optics by breaking the memory wall of full-wave simulation</title>
+    <link href="https://doi.org/10.48550/arxiv.2609.30039"/>
+    <id>https://ymahlau.github.io/citations/#arxiv:2609.30039</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>Hyoseok Park, 박연상. arXiv (Cornell University) 2026. Cites: A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures; Numerical field optimization for enhanced efficiency in time-reversible gradient computation of open-source GPU-accelerated FDTD simulations</summary>
+  </entry>
+  <entry>
+    <title>Spectro-temporal shaping of broadband optical wavepackets via programmable on-chip photonics</title>
+    <link href="https://doi.org/10.48550/arxiv.2609.07934"/>
+    <id>https://ymahlau.github.io/citations/#arxiv:2609.07934</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>Bruno Pessoa Chaves, Jérémy Saucourt, Van Thuy Hoang, Alexis Bougaud, Yassin Boussafa, Erwan Ferrandon. arXiv (Cornell University) 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
+  </entry>
+  <entry>
+    <title>Roadmap on solar energy plasmonics</title>
+    <link href="https://doi.org/10.1088/2399-1984/ae642d"/>
+    <id>https://ymahlau.github.io/citations/#doi:10.1088/2399-1984/ae642d</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>Anthony Centeno, Hala Jarallah El-Khozondar, Alessandro Alabastri, Xingda An, Fiona J. Beck, Xiaorong Cheng. Nano Futures 2026. Cites: A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures</summary>
+  </entry>
   <entry>
     <title>Roadmap on 5D Photonics for nano and beyond</title>
     <link href="https://doi.org/10.1088/2399-1984/ae8631"/>
