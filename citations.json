@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-09T13:58:29Z",
+ "generated_at": "2026-11-16T13:43:59Z",
  "tracking_since": "2026-11-02",
  "name": "Yannik Mahlau",
  "self_name": {
@@ -76,7 +76,7 @@
    "title": "Quantized Inverse Design for Photonic Integrated Circuits",
    "year": 2025,
    "url": "https://doi.org/10.1021/acsomega.4c10958",
-   "citation_count": 20
+   "citation_count": 21
   },
   {
    "id": "mastering-zero-shot-interactions-in-cooperative-and-competit",
@@ -90,7 +90,7 @@
    "title": "[Re] On Explainability of Graph Neural Networks via Subgraph Explorations",
    "year": 2023,
    "url": "https://doi.org/10.5281/zenodo.8173752",
-   "citation_count": 0
+   "citation_count": 2
   },
   {
    "id": "fidelity-of-ensemble-aggregation-for-saliency-map-explanatio",
@@ -101,6 +101,99 @@
   }
  ],
  "citations": [
+  {
+   "title": "Inverse design of volumetric polymer spectral routers with connectivity and anisotropic feature-size control",
+   "authors": [
+    "Kyungmin Kim",
+    "JUNSEO HAN",
+    "Changkyun Lee",
+    "Seunghyun Lee",
+    "Chanik Kang",
+    "Haejun Chung"
+   ],
+   "year": 2026,
+   "publication_date": "2026-11-01",
+   "venue": "Materials & Design",
+   "url": "https://doi.org/10.1016/j.matdes.2026.117525",
+   "doi": "10.1016/j.matdes.2026.117525",
+   "arxiv": null,
+   "cites": [
+    "quantized-inverse-design-for-photonic-integrated-circuits"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "uid": "doi:10.1016/j.matdes.2026.117525",
+   "keys": [
+    "doi:10.1016/j.matdes.2026.117525",
+    "title:inversedesignofvolumetricpolymerspectralrouterswithconnectivityandanisotropicfeaturesizecontrol"
+   ]
+  },
+  {
+   "title": "A Quantum Recurrent Neural Network-Based Community Detection Framework for,Scalable Influence Maximization in Dynamic Online Social Networks",
+   "authors": [
+    "Denis R",
+    "Kishor Kumar Reddy C",
+    "P. R. Anisha",
+    "Lilian Anthonysamy",
+    "Wan-Noorshahida Mohd-Isa"
+   ],
+   "year": 2026,
+   "publication_date": "2026-01-01",
+   "venue": "SSRN Electronic Journal",
+   "url": "https://doi.org/10.2139/ssrn.7450766",
+   "doi": "10.2139/ssrn.7450766",
+   "arxiv": null,
+   "cites": [
+    "re-on-explainability-of-graph-neural-networks-via-subgraph-e"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "uid": "doi:10.2139/ssrn.7450766",
+   "keys": [
+    "doi:10.2139/ssrn.7450766",
+    "title:aquantumrecurrentneuralnetworkbasedcommunitydetectionframeworkforscalableinfluencemaximizationindynamiconlinesocialnetworks"
+   ]
+  },
+  {
+   "title": "MbExplainer: Multilevel bandit-based explanations for downstream models with augmented graph embeddings",
+   "authors": [
+    "Ashkan Golgoon",
+    "Ryan Franks",
+    "Khashayar Filom",
+    "Arjun Ravi Kannan"
+   ],
+   "year": 2025,
+   "publication_date": "2025-08-05",
+   "venue": "Machine Learning",
+   "url": "https://doi.org/10.1007/s10994-025-06830-0",
+   "doi": "10.1007/s10994-025-06830-0",
+   "arxiv": null,
+   "cites": [
+    "re-on-explainability-of-graph-neural-networks-via-subgraph-e"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-16",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "uid": "doi:10.1007/s10994-025-06830-0",
+   "keys": [
+    "doi:10.1007/s10994-025-06830-0",
+    "title:mbexplainermultilevelbanditbasedexplanationsfordownstreammodelswithaugmentedgraphembeddings"
+   ]
+  },
   {
    "title": "PROPEL: A Memory-Driven, Adaptive Vector-Flow-Field Router with Process-Aware Waveguide Generation for Large-Scale Photonic Integrated Circuits",
    "authors": [
@@ -125,7 +218,7 @@
    "self_citation": false,
    "first_seen": "2026-11-09",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1145/3862639",
    "keys": [
     "doi:10.1145/3862639",
@@ -154,7 +247,7 @@
    "self_citation": false,
    "first_seen": "2026-11-09",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2609.30039",
    "keys": [
     "arxiv:2609.30039",
@@ -192,7 +285,7 @@
    "self_citation": false,
    "first_seen": "2026-11-09",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2609.07934",
    "keys": [
     "arxiv:2609.07934",
@@ -249,11 +342,39 @@
    "self_citation": false,
    "first_seen": "2026-11-09",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1088/2399-1984/ae642d",
    "keys": [
     "doi:10.1088/2399-1984/ae642d",
     "title:roadmaponsolarenergyplasmonics"
+   ]
+  },
+  {
+   "title": "Smart Electro-Optic Polymers and Their Applications",
+   "authors": [
+    "Abhayakrishna Bhat",
+    "Sai Pavan Prashanth Sadhu"
+   ],
+   "year": 2026,
+   "publication_date": "2026-10-06",
+   "venue": "Springer series in materials science",
+   "url": "https://doi.org/10.1007/978-3-032-21977-0_12",
+   "doi": "10.1007/978-3-032-21977-0_12",
+   "arxiv": null,
+   "cites": [
+    "a-flexible-framework-for-large-scale-fdtd-simulations-open-s"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-06",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-16",
+   "uid": "doi:10.1007/978-3-032-21977-0_12",
+   "keys": [
+    "doi:10.1007/978-3-032-21977-0_12",
+    "title:smartelectroopticpolymersandtheirapplications"
    ]
   },
   {
@@ -375,39 +496,11 @@
    "self_citation": true,
    "first_seen": "2026-11-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1088/2399-1984/ae8631",
    "keys": [
     "doi:10.1088/2399-1984/ae8631",
     "title:roadmapon5dphotonicsfornanoandbeyond"
-   ]
-  },
-  {
-   "title": "Smart Electro-Optic Polymers and Their Applications",
-   "authors": [
-    "Abhayakrishna Bhat",
-    "Sai Pavan Prashanth Sadhu"
-   ],
-   "year": 2026,
-   "publication_date": "2026-01-01",
-   "venue": "Springer series in materials science",
-   "url": "https://doi.org/10.1007/978-3-032-21977-0_12",
-   "doi": "10.1007/978-3-032-21977-0_12",
-   "arxiv": null,
-   "cites": [
-    "a-flexible-framework-for-large-scale-fdtd-simulations-open-s"
-   ],
-   "sources": [
-    "openalex"
-   ],
-   "self_citation": false,
-   "first_seen": "2026-11-06",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
-   "uid": "doi:10.1007/978-3-032-21977-0_12",
-   "keys": [
-    "doi:10.1007/978-3-032-21977-0_12",
-    "title:smartelectroopticpolymersandtheirapplications"
    ]
   },
   {
@@ -433,7 +526,7 @@
    "self_citation": false,
    "first_seen": "2026-11-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1515/joc-2025-0384",
    "keys": [
     "doi:10.1515/joc-2025-0384",
@@ -464,7 +557,7 @@
    "self_citation": false,
    "first_seen": "2026-11-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1021/acsphotonics.4c02266",
    "keys": [
     "doi:10.1021/acsphotonics.4c02266",
@@ -556,7 +649,7 @@
    "self_citation": false,
    "first_seen": "2026-09-19",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1021/acsphotonics.6c01289",
    "keys": [
     "doi:10.1021/acsphotonics.6c01289",
@@ -584,7 +677,7 @@
    "self_citation": false,
    "first_seen": "2026-08-20",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2608.19820",
    "keys": [
     "arxiv:2608.19820",
@@ -618,7 +711,7 @@
    "self_citation": false,
    "first_seen": "2026-08-19",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1364/oe.603124",
    "keys": [
     "doi:10.1364/oe.603124",
@@ -680,7 +773,7 @@
    "self_citation": false,
    "first_seen": "2026-08-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1002/nap2.70242",
    "keys": [
     "doi:10.1002/nap2.70242",
@@ -708,7 +801,7 @@
    "self_citation": false,
    "first_seen": "2026-07-27",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.3390/opt7040054",
    "keys": [
     "doi:10.3390/opt7040054",
@@ -735,7 +828,7 @@
    "self_citation": false,
    "first_seen": "2026-07-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2607.23529",
    "keys": [
     "arxiv:2607.23529",
@@ -765,7 +858,7 @@
    "self_citation": false,
    "first_seen": "2026-07-13",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1103/kmw2-2tx1",
    "keys": [
     "doi:10.1103/kmw2-2tx1",
@@ -795,7 +888,7 @@
    "self_citation": false,
    "first_seen": "2026-07-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1016/j.measurement.2026.122446",
    "keys": [
     "doi:10.1016/j.measurement.2026.122446",
@@ -834,7 +927,7 @@
    "self_citation": true,
    "first_seen": "2026-07-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1109/sum69529.2026.11660109",
    "keys": [
     "doi:10.1109/sum69529.2026.11660109",
@@ -897,7 +990,7 @@
    "self_citation": false,
    "first_seen": "2026-06-23",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1038/s41598-026-52039-z",
    "keys": [
     "doi:10.1038/s41598-026-52039-z",
@@ -958,7 +1051,7 @@
    "self_citation": false,
    "first_seen": "2026-06-09",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1021/acs.jpca.6c02377",
    "keys": [
     "doi:10.1021/acs.jpca.6c02377",
@@ -990,7 +1083,7 @@
    "self_citation": true,
    "first_seen": "2026-06-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1364/oe.600198",
    "keys": [
     "doi:10.1364/oe.600198",
@@ -1084,7 +1177,7 @@
    "self_citation": false,
    "first_seen": "2026-05-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1002/lpor.71350",
    "keys": [
     "doi:10.1002/lpor.71350",
@@ -1117,7 +1210,7 @@
    "self_citation": true,
    "first_seen": "2026-03-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2603.24027",
    "keys": [
     "arxiv:2603.24027",
@@ -1153,7 +1246,7 @@
    "self_citation": true,
    "first_seen": "2026-03-04",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1117/12.3079578",
    "keys": [
     "doi:10.1117/12.3079578",
@@ -1181,7 +1274,7 @@
    "self_citation": false,
    "first_seen": "2026-03-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1007/s11082-026-08736-0",
    "keys": [
     "doi:10.1007/s11082-026-08736-0",
@@ -1213,7 +1306,7 @@
    "self_citation": false,
    "first_seen": "2026-02-21",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2602.18666",
    "keys": [
     "arxiv:2602.18666",
@@ -1276,7 +1369,7 @@
    "self_citation": false,
    "first_seen": "2026-02-05",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1109/acdsa67686.2026.11467920",
    "keys": [
     "arxiv:2604.00132",
@@ -1312,7 +1405,7 @@
    "self_citation": false,
    "first_seen": "2026-02-03",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1002/lpor.71486",
    "keys": [
     "arxiv:2602.03142",
@@ -1345,7 +1438,7 @@
    "self_citation": true,
    "first_seen": "2026-01-13",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.21105/joss.08912",
    "keys": [
     "doi:10.21105/joss.08912",
@@ -1376,7 +1469,7 @@
    "self_citation": false,
    "first_seen": "2026-01-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1109/jmmct.2026.3708995",
    "keys": [
     "doi:10.1109/jmmct.2026.3708995",
@@ -1410,7 +1503,7 @@
    "self_citation": false,
    "first_seen": "2026-01-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.29026/oes.2026.260058",
    "keys": [
     "doi:10.29026/oes.2026.260058",
@@ -1470,7 +1563,7 @@
    "self_citation": false,
    "first_seen": "2025-12-17",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2512.15694",
    "keys": [
     "arxiv:2512.15694",
@@ -1500,7 +1593,7 @@
    "self_citation": false,
    "first_seen": "2025-12-09",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1063/5.0316814",
    "keys": [
     "arxiv:2512.08614",
@@ -1559,7 +1652,7 @@
    "self_citation": false,
    "first_seen": "2025-09-23",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1364/oe.568166",
    "keys": [
     "doi:10.1364/oe.568166",
@@ -1589,7 +1682,7 @@
    "self_citation": false,
    "first_seen": "2025-08-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1364/josab.577452",
    "keys": [
     "arxiv:2508.19436",
@@ -1618,7 +1711,7 @@
    "self_citation": false,
    "first_seen": "2025-08-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1063/5.0283167",
    "keys": [
     "arxiv:2508.20487",
@@ -1653,7 +1746,7 @@
    "self_citation": false,
    "first_seen": "2025-08-14",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1515/nanoph-2025-0507",
    "keys": [
     "arxiv:2508.10277",
@@ -1682,7 +1775,7 @@
    "self_citation": false,
    "first_seen": "2025-07-13",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1109/ap-s/cnc-usnc-ursi55537.2025.11266615",
    "keys": [
     "doi:10.1109/ap-s/cnc-usnc-ursi55537.2025.11266615",
@@ -1711,7 +1804,7 @@
    "self_citation": false,
    "first_seen": "2025-07-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1002/adom.202502062",
    "keys": [
     "arxiv:2507.00546",
@@ -1811,7 +1904,7 @@
    "self_citation": false,
    "first_seen": "2025-05-14",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.21468/scipostphyscodeb.60",
    "keys": [
     "arxiv:2505.09545",
@@ -1847,7 +1940,7 @@
    "self_citation": true,
    "first_seen": "2025-03-19",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1117/12.3053078",
    "keys": [
     "doi:10.1117/12.3053078",
@@ -1877,7 +1970,7 @@
    "self_citation": false,
    "first_seen": "2025-02-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1109/tap.2025.3590211",
    "keys": [
     "arxiv:2502.19352",
@@ -1912,7 +2005,7 @@
    "self_citation": true,
    "first_seen": "2024-12-16",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "doi:10.1117/12.3052639",
    "keys": [
     "arxiv:2412.12360",
@@ -1943,7 +2036,7 @@
    "self_citation": false,
    "first_seen": "2024-12-03",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-11-16",
    "uid": "arxiv:2412.02275",
    "keys": [
     "arxiv:2412.02275",
