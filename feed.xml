@@ -3,7 +3,42 @@
   <title>New citations of Yannik Mahlau</title>
   <link href="https://ymahlau.github.io/citations/"/>
   <id>https://ymahlau.github.io/citations/</id>
-  <updated>2026-11-16T13:43:59Z</updated>
+  <updated>2026-11-23T16:05:10Z</updated>
+  <entry>
+    <title>Lesion-Aware Explainable AI for Diabetic Retinopathy Grading from Fundus Images</title>
+    <link href="https://doi.org/10.48550/arxiv.2611.19550"/>
+    <id>https://ymahlau.github.io/citations/#arxiv:2611.19550</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Trường Thịnh Nguyễn, Nguyen Hai Phong, Truong Thanh Hung Nguyen, Giang Son Tran, Hung Cao. arXiv (Cornell University) 2026. Cites: Fidelity of Ensemble Aggregation for Saliency Map Explanations using Bayesian Optimization Techniques</summary>
+  </entry>
+  <entry>
+    <title>Colloidal 2D WS2 nanosheets exhibiting high-purity single photon emission</title>
+    <link href="https://doi.org/10.48550/arxiv.2611.06144"/>
+    <id>https://ymahlau.github.io/citations/#arxiv:2611.06144</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Markus Xemaire, Jakob Keck, Marco Kögel, Marc Brecht, Jannik C. Meyer, Alfred Johann Meixner. arXiv (Cornell University) 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
+  </entry>
+  <entry>
+    <title>End-to-End Physical Design Automation Flow for Yield-Optimized Inverse-Designed Large-Scale Electronic-Photonic Integrated Circuits</title>
+    <link href="https://doi.org/10.1145/3770743.3807764"/>
+    <id>https://ymahlau.github.io/citations/#doi:10.1145/3770743.3807764</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Hongjian Zhou, Haoyu Yang, Haoxing Ren, J. Matres, Jiaqi Gu. ACM/IEEE Design Automation Conference (DAC) 2026. Cites: GDSFactory: An Open-Source Python Library for Chip Design and Simulation</summary>
+  </entry>
+  <entry>
+    <title>Determining graphlet explanations for machine learning on graphs</title>
+    <link href="https://doi.org/10.1371/journal.pcsy.0000067"/>
+    <id>https://ymahlau.github.io/citations/#doi:10.1371/journal.pcsy.0000067</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Bettina Soós, Gonzalo Nápoles, Pieter H.M. Spronck, Çíçek Güven. PLOS complex systems. 2025. Cites: [Re] On Explainability of Graph Neural Networks via Subgraph Explorations</summary>
+  </entry>
+  <entry>
+    <title>Deciphering Experimental Reactivity of Metal Clusters Toward N2 Activation Using Graph Neural Networks</title>
+    <link href="https://doi.org/10.1021/jacsau.5c00764"/>
+    <id>https://ymahlau.github.io/citations/#doi:10.1021/jacsau.5c00764</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Yinhe Wang, Chao Wang, Li-Hui Mou, Jun Jiang. JACS Au 2025. Cites: [Re] On Explainability of Graph Neural Networks via Subgraph Explorations</summary>
+  </entry>
   <entry>
     <title>Inverse design of volumetric polymer spectral routers with connectivity and anisotropic feature-size control</title>
     <link href="https://doi.org/10.1016/j.matdes.2026.117525"/>
@@ -33,6 +68,13 @@
     <summary>A. Abdur Rahman Akib, Eunso Shin, Jonathan Rogers, Jonathan Wierer, Stanley S. Cheung. ACM Transactions on Design Automation of Electronic Systems 2026. Cites: GDSFactory: An Open-Source Python Library for Chip Design and Simulation</summary>
   </entry>
   <entry>
+    <title>Roadmap on solar energy plasmonics</title>
+    <link href="https://doi.org/10.1088/2399-1984/ae642d"/>
+    <id>https://ymahlau.github.io/citations/#doi:10.1088/2399-1984/ae642d</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>Anthony Centeno, Hala Jarallah El-Khozondar, Alessandro Alabastri, Xingda An, Fiona J. Beck, Xiaorong Cheng. Nano Futures 2026. Cites: A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures</summary>
+  </entry>
+  <entry>
     <title>Inverse design of large-scale freeform meta-optics by breaking the memory wall of full-wave simulation</title>
     <link href="https://doi.org/10.48550/arxiv.2609.30039"/>
     <id>https://ymahlau.github.io/citations/#arxiv:2609.30039</id>
@@ -47,13 +89,6 @@
     <summary>Bruno Pessoa Chaves, Jérémy Saucourt, Van Thuy Hoang, Alexis Bougaud, Yassin Boussafa, Erwan Ferrandon. arXiv (Cornell University) 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
   </entry>
   <entry>
-    <title>Roadmap on solar energy plasmonics</title>
-    <link href="https://doi.org/10.1088/2399-1984/ae642d"/>
-    <id>https://ymahlau.github.io/citations/#doi:10.1088/2399-1984/ae642d</id>
-    <updated>2026-11-09T00:00:00Z</updated>
-    <summary>Anthony Centeno, Hala Jarallah El-Khozondar, Alessandro Alabastri, Xingda An, Fiona J. Beck, Xiaorong Cheng. Nano Futures 2026. Cites: A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures</summary>
-  </entry>
-  <entry>
     <title>Smart Electro-Optic Polymers and Their Applications</title>
     <link href="https://doi.org/10.1007/978-3-032-21977-0_12"/>
     <id>https://ymahlau.github.io/citations/#doi:10.1007/978-3-032-21977-0_12</id>
@@ -65,7 +100,7 @@
     <link href="https://doi.org/10.1088/2399-1984/ae8631"/>
     <id>https://ymahlau.github.io/citations/#doi:10.1088/2399-1984/ae8631</id>
     <updated>2026-11-06T00:00:00Z</updated>
-    <summary>Ayhan Demircan, Andrey B. Evlyukhin, Uwe Morgner, Oliver Melchert, Ihar Babushkin, Shihao Zhang. Nano Futures 2026. Cites: Gradient-informed Bayesian and interior point optimization for efficient inverse design in nanophotonics</summary>
+    <summary>Ayhan Demircan, Andrey B. Evlyukhin, Uwe Morgner, Oliver Melchert, Ihar Babushkin, Shihao Zhang. Nano Futures 2026. Cites: Gradient-informed Bayesian and interior point optimization for efficient inverse design in nanophotonics; A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures; Quantized Inverse Design for Photonic Integrated Circuits</summary>
   </entry>
   <entry>
     <title>Explainable AI for inverse-design of optical network on chip routers</title>

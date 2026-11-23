@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-16T13:43:59Z",
+ "generated_at": "2026-11-23T16:05:10Z",
  "tracking_since": "2026-11-02",
  "name": "Yannik Mahlau",
  "self_name": {
@@ -13,7 +13,7 @@
    "title": "GDSFactory: An Open-Source Python Library for Chip Design and Simulation",
    "year": 2026,
    "url": "https://doi.org/10.1109/sum69529.2026.11660109",
-   "citation_count": 1
+   "citation_count": 2
   },
   {
    "id": "gradient-informed-bayesian-and-interior-point-optimization-f",
@@ -48,14 +48,14 @@
    "title": "Roadmap on 5D Photonics for nano and beyond",
    "year": 2026,
    "url": "https://doi.org/10.1088/2399-1984/ae8631",
-   "citation_count": 2
+   "citation_count": 3
   },
   {
    "id": "a-flexible-framework-for-large-scale-fdtd-simulations-open-s",
    "title": "A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures",
    "year": 2025,
    "url": "https://doi.org/10.1117/12.3052639",
-   "citation_count": 24
+   "citation_count": 26
   },
   {
    "id": "fdtdx-high-performance-open-source-fdtd-simulation-with-auto",
@@ -76,7 +76,7 @@
    "title": "Quantized Inverse Design for Photonic Integrated Circuits",
    "year": 2025,
    "url": "https://doi.org/10.1021/acsomega.4c10958",
-   "citation_count": 21
+   "citation_count": 22
   },
   {
    "id": "mastering-zero-shot-interactions-in-cooperative-and-competit",
@@ -90,17 +90,172 @@
    "title": "[Re] On Explainability of Graph Neural Networks via Subgraph Explorations",
    "year": 2023,
    "url": "https://doi.org/10.5281/zenodo.8173752",
-   "citation_count": 2
+   "citation_count": 4
   },
   {
    "id": "fidelity-of-ensemble-aggregation-for-saliency-map-explanatio",
    "title": "Fidelity of Ensemble Aggregation for Saliency Map Explanations using Bayesian Optimization Techniques",
    "year": 2022,
    "url": "https://doi.org/10.48550/arxiv.2207.01565",
-   "citation_count": 1
+   "citation_count": 2
   }
  ],
  "citations": [
+  {
+   "title": "Lesion-Aware Explainable AI for Diabetic Retinopathy Grading from Fundus Images",
+   "authors": [
+    "Trường Thịnh Nguyễn",
+    "Nguyen Hai Phong",
+    "Truong Thanh Hung Nguyen",
+    "Giang Son Tran",
+    "Hung Cao"
+   ],
+   "year": 2026,
+   "publication_date": "2026-11-14",
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2611.19550",
+   "doi": "10.48550/arxiv.2611.19550",
+   "arxiv": "2611.19550",
+   "cites": [
+    "fidelity-of-ensemble-aggregation-for-saliency-map-explanatio"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-23",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-23",
+   "uid": "arxiv:2611.19550",
+   "keys": [
+    "arxiv:2611.19550",
+    "title:lesionawareexplainableaifordiabeticretinopathygradingfromfundusimages"
+   ]
+  },
+  {
+   "title": "Colloidal 2D WS2 nanosheets exhibiting high-purity single photon emission",
+   "authors": [
+    "Markus Xemaire",
+    "Jakob Keck",
+    "Marco Kögel",
+    "Marc Brecht",
+    "Jannik C. Meyer",
+    "Alfred Johann Meixner",
+    "Jannika Lauth"
+   ],
+   "year": 2026,
+   "publication_date": "2026-11-04",
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2611.06144",
+   "doi": "10.48550/arxiv.2611.06144",
+   "arxiv": "2611.06144",
+   "cites": [
+    "roadmap-on-5d-photonics-for-nano-and-beyond"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-23",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-23",
+   "uid": "arxiv:2611.06144",
+   "keys": [
+    "arxiv:2611.06144",
+    "title:colloidal2dws2nanosheetsexhibitinghighpuritysinglephotonemission"
+   ]
+  },
+  {
+   "title": "End-to-End Physical Design Automation Flow for Yield-Optimized Inverse-Designed Large-Scale Electronic-Photonic Integrated Circuits",
+   "authors": [
+    "Hongjian Zhou",
+    "Haoyu Yang",
+    "Haoxing Ren",
+    "J. Matres",
+    "Jiaqi Gu"
+   ],
+   "year": 2026,
+   "publication_date": "2026-07-26",
+   "venue": "ACM/IEEE Design Automation Conference (DAC)",
+   "url": "https://doi.org/10.1145/3770743.3807764",
+   "doi": "10.1145/3770743.3807764",
+   "arxiv": null,
+   "cites": [
+    "gdsfactory-an-open-source-python-library-for-chip-design-and"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-23",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-23",
+   "uid": "doi:10.1145/3770743.3807764",
+   "keys": [
+    "doi:10.1145/3770743.3807764",
+    "title:endtoendphysicaldesignautomationflowforyieldoptimizedinversedesignedlargescaleelectronicphotonicintegratedcircuits"
+   ]
+  },
+  {
+   "title": "Determining graphlet explanations for machine learning on graphs",
+   "authors": [
+    "Bettina Soós",
+    "Gonzalo Nápoles",
+    "Pieter H.M. Spronck",
+    "Çíçek Güven"
+   ],
+   "year": 2025,
+   "publication_date": "2025-08-26",
+   "venue": "PLOS complex systems.",
+   "url": "https://doi.org/10.1371/journal.pcsy.0000067",
+   "doi": "10.1371/journal.pcsy.0000067",
+   "arxiv": null,
+   "cites": [
+    "re-on-explainability-of-graph-neural-networks-via-subgraph-e"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-23",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-23",
+   "uid": "doi:10.1371/journal.pcsy.0000067",
+   "keys": [
+    "doi:10.1371/journal.pcsy.0000067",
+    "title:determininggraphletexplanationsformachinelearningongraphs"
+   ]
+  },
+  {
+   "title": "Deciphering Experimental Reactivity of Metal Clusters Toward N2 Activation Using Graph Neural Networks",
+   "authors": [
+    "Yinhe Wang",
+    "Chao Wang",
+    "Li-Hui Mou",
+    "Jun Jiang"
+   ],
+   "year": 2025,
+   "publication_date": "2025-07-15",
+   "venue": "JACS Au",
+   "url": "https://doi.org/10.1021/jacsau.5c00764",
+   "doi": "10.1021/jacsau.5c00764",
+   "arxiv": null,
+   "cites": [
+    "re-on-explainability-of-graph-neural-networks-via-subgraph-e"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-23",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-23",
+   "uid": "doi:10.1021/jacsau.5c00764",
+   "keys": [
+    "doi:10.1021/jacsau.5c00764",
+    "title:decipheringexperimentalreactivityofmetalclusterstowardn2activationusinggraphneuralnetworks"
+   ]
+  },
   {
    "title": "Inverse design of volumetric polymer spectral routers with connectivity and anisotropic feature-size control",
    "authors": [
@@ -112,7 +267,7 @@
     "Haejun Chung"
    ],
    "year": 2026,
-   "publication_date": "2026-11-01",
+   "publication_date": "2026-11-14",
    "venue": "Materials & Design",
    "url": "https://doi.org/10.1016/j.matdes.2026.117525",
    "doi": "10.1016/j.matdes.2026.117525",
@@ -126,7 +281,7 @@
    "self_citation": false,
    "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1016/j.matdes.2026.117525",
    "keys": [
     "doi:10.1016/j.matdes.2026.117525",
@@ -157,7 +312,7 @@
    "self_citation": false,
    "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.2139/ssrn.7450766",
    "keys": [
     "doi:10.2139/ssrn.7450766",
@@ -187,7 +342,7 @@
    "self_citation": false,
    "first_seen": "2026-11-16",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1007/s10994-025-06830-0",
    "keys": [
     "doi:10.1007/s10994-025-06830-0",
@@ -218,78 +373,11 @@
    "self_citation": false,
    "first_seen": "2026-11-09",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1145/3862639",
    "keys": [
     "doi:10.1145/3862639",
     "title:propelamemorydrivenadaptivevectorflowfieldrouterwithprocessawarewaveguidegenerationforlargescalephotonicintegratedcircuits"
-   ]
-  },
-  {
-   "title": "Inverse design of large-scale freeform meta-optics by breaking the memory wall of full-wave simulation",
-   "authors": [
-    "Hyoseok Park",
-    "박연상"
-   ],
-   "year": 2026,
-   "publication_date": "2026-09-24",
-   "venue": "arXiv (Cornell University)",
-   "url": "https://doi.org/10.48550/arxiv.2609.30039",
-   "doi": "10.48550/arxiv.2609.30039",
-   "arxiv": "2609.30039",
-   "cites": [
-    "a-flexible-framework-for-large-scale-fdtd-simulations-open-s",
-    "numerical-field-optimization-for-enhanced-efficiency-in-time"
-   ],
-   "sources": [
-    "openalex"
-   ],
-   "self_citation": false,
-   "first_seen": "2026-11-09",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "uid": "arxiv:2609.30039",
-   "keys": [
-    "arxiv:2609.30039",
-    "title:inversedesignoflargescalefreeformmetaopticsbybreakingthememorywalloffullwavesimulation"
-   ]
-  },
-  {
-   "title": "Spectro-temporal shaping of broadband optical wavepackets via programmable on-chip photonics",
-   "authors": [
-    "Bruno Pessoa Chaves",
-    "Jérémy Saucourt",
-    "Van Thuy Hoang",
-    "Alexis Bougaud",
-    "Yassin Boussafa",
-    "Erwan Ferrandon",
-    "Sai Tak Chu",
-    "Brent E. Little",
-    "David Moss",
-    "Roberto Morandotti",
-    "Vincent Couderc",
-    "Benjamin Wetzel"
-   ],
-   "year": 2026,
-   "publication_date": "2026-09-07",
-   "venue": "arXiv (Cornell University)",
-   "url": "https://doi.org/10.48550/arxiv.2609.07934",
-   "doi": "10.48550/arxiv.2609.07934",
-   "arxiv": "2609.07934",
-   "cites": [
-    "roadmap-on-5d-photonics-for-nano-and-beyond"
-   ],
-   "sources": [
-    "openalex"
-   ],
-   "self_citation": false,
-   "first_seen": "2026-11-09",
-   "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
-   "uid": "arxiv:2609.07934",
-   "keys": [
-    "arxiv:2609.07934",
-    "title:spectrotemporalshapingofbroadbandopticalwavepacketsviaprogrammableonchipphotonics"
    ]
   },
   {
@@ -328,7 +416,7 @@
     "Haochen Zhou"
    ],
    "year": 2026,
-   "publication_date": "2026-04-23",
+   "publication_date": "2026-10-09",
    "venue": "Nano Futures",
    "url": "https://doi.org/10.1088/2399-1984/ae642d",
    "doi": "10.1088/2399-1984/ae642d",
@@ -342,11 +430,78 @@
    "self_citation": false,
    "first_seen": "2026-11-09",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1088/2399-1984/ae642d",
    "keys": [
     "doi:10.1088/2399-1984/ae642d",
     "title:roadmaponsolarenergyplasmonics"
+   ]
+  },
+  {
+   "title": "Inverse design of large-scale freeform meta-optics by breaking the memory wall of full-wave simulation",
+   "authors": [
+    "Hyoseok Park",
+    "박연상"
+   ],
+   "year": 2026,
+   "publication_date": "2026-09-24",
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2609.30039",
+   "doi": "10.48550/arxiv.2609.30039",
+   "arxiv": "2609.30039",
+   "cites": [
+    "a-flexible-framework-for-large-scale-fdtd-simulations-open-s",
+    "numerical-field-optimization-for-enhanced-efficiency-in-time"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-09",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-23",
+   "uid": "arxiv:2609.30039",
+   "keys": [
+    "arxiv:2609.30039",
+    "title:inversedesignoflargescalefreeformmetaopticsbybreakingthememorywalloffullwavesimulation"
+   ]
+  },
+  {
+   "title": "Spectro-temporal shaping of broadband optical wavepackets via programmable on-chip photonics",
+   "authors": [
+    "Bruno Pessoa Chaves",
+    "Jérémy Saucourt",
+    "Van Thuy Hoang",
+    "Alexis Bougaud",
+    "Yassin Boussafa",
+    "Erwan Ferrandon",
+    "Sai Tak Chu",
+    "Brent E. Little",
+    "David Moss",
+    "Roberto Morandotti",
+    "Vincent Couderc",
+    "Benjamin Wetzel"
+   ],
+   "year": 2026,
+   "publication_date": "2026-09-07",
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2609.07934",
+   "doi": "10.48550/arxiv.2609.07934",
+   "arxiv": "2609.07934",
+   "cites": [
+    "roadmap-on-5d-photonics-for-nano-and-beyond"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "self_citation": false,
+   "first_seen": "2026-11-09",
+   "first_seen_estimated": false,
+   "last_seen": "2026-11-23",
+   "uid": "arxiv:2609.07934",
+   "keys": [
+    "arxiv:2609.07934",
+    "title:spectrotemporalshapingofbroadbandopticalwavepacketsviaprogrammableonchipphotonics"
    ]
   },
   {
@@ -370,7 +525,7 @@
    "self_citation": false,
    "first_seen": "2026-11-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1007/978-3-032-21977-0_12",
    "keys": [
     "doi:10.1007/978-3-032-21977-0_12",
@@ -488,7 +643,9 @@
    "doi": "10.1088/2399-1984/ae8631",
    "arxiv": null,
    "cites": [
-    "gradient-informed-bayesian-and-interior-point-optimization-f"
+    "gradient-informed-bayesian-and-interior-point-optimization-f",
+    "a-flexible-framework-for-large-scale-fdtd-simulations-open-s",
+    "quantized-inverse-design-for-photonic-integrated-circuits"
    ],
    "sources": [
     "openalex"
@@ -496,7 +653,7 @@
    "self_citation": true,
    "first_seen": "2026-11-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1088/2399-1984/ae8631",
    "keys": [
     "doi:10.1088/2399-1984/ae8631",
@@ -512,7 +669,7 @@
     "Monali Chaudhari"
    ],
    "year": 2025,
-   "publication_date": "2025-10-20",
+   "publication_date": "2025-10-21",
    "venue": "Journal of Optical Communications",
    "url": "https://doi.org/10.1515/joc-2025-0384",
    "doi": "10.1515/joc-2025-0384",
@@ -526,7 +683,7 @@
    "self_citation": false,
    "first_seen": "2026-11-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1515/joc-2025-0384",
    "keys": [
     "doi:10.1515/joc-2025-0384",
@@ -557,7 +714,7 @@
    "self_citation": false,
    "first_seen": "2026-11-06",
    "first_seen_estimated": false,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1021/acsphotonics.4c02266",
    "keys": [
     "doi:10.1021/acsphotonics.4c02266",
@@ -569,27 +726,27 @@
    "authors": [
     "Christoph Stockinger",
     "Marko Šimić",
-    "John O. Adeniran",
-    "N. Pruiti",
-    "M. Sorel",
-    "P. Banzer"
+    "J. O. Adéníran",
+    "Natale G. Pruiti",
+    "Marc Sorel",
+    "Peter Banzer"
    ],
    "year": 2026,
    "publication_date": "2026-10-08",
-   "venue": null,
-   "url": "https://arxiv.org/abs/2610.11453",
-   "doi": null,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2610.11453",
+   "doi": "10.48550/arxiv.2610.11453",
    "arxiv": "2610.11453",
    "cites": [
     "fdtdx-high-performance-open-source-fdtd-simulation-with-auto"
    ],
    "sources": [
-    "semanticscholar"
+    "openalex"
    ],
    "self_citation": false,
    "first_seen": "2026-10-08",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-02",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2610.11453",
    "keys": [
     "arxiv:2610.11453",
@@ -599,11 +756,11 @@
   {
    "title": "rfx: An End-to-End Differentiable 3-D FDTD Simulator for RF and Microwave Engineering",
    "authors": [
-    "B. Kim"
+    "Byungkwan Kim"
    ],
    "year": 2026,
-   "publication_date": "2026-10-01",
-   "venue": "IEEE transactions on microwave theory and techniques",
+   "publication_date": "2026-09-09",
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
    "url": "https://doi.org/10.1109/tmtt.2026.3729863",
    "doi": "10.1109/tmtt.2026.3729863",
    "arxiv": null,
@@ -611,12 +768,12 @@
     "a-flexible-framework-for-large-scale-fdtd-simulations-open-s"
    ],
    "sources": [
-    "semanticscholar"
+    "openalex"
    ],
    "self_citation": false,
    "first_seen": "2026-10-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-02",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1109/tmtt.2026.3729863",
    "keys": [
     "doi:10.1109/tmtt.2026.3729863",
@@ -649,7 +806,7 @@
    "self_citation": false,
    "first_seen": "2026-09-19",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1021/acsphotonics.6c01289",
    "keys": [
     "doi:10.1021/acsphotonics.6c01289",
@@ -677,7 +834,7 @@
    "self_citation": false,
    "first_seen": "2026-08-20",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2608.19820",
    "keys": [
     "arxiv:2608.19820",
@@ -697,7 +854,7 @@
     "R. Orobtchouk"
    ],
    "year": 2026,
-   "publication_date": "2026-08-19",
+   "publication_date": "2026-09-08",
    "venue": "Optics Express",
    "url": "https://doi.org/10.1364/oe.603124",
    "doi": "10.1364/oe.603124",
@@ -711,7 +868,7 @@
    "self_citation": false,
    "first_seen": "2026-08-19",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1364/oe.603124",
    "keys": [
     "doi:10.1364/oe.603124",
@@ -724,26 +881,26 @@
     "Oliver Kuster",
     "Tim Alletzhäusser",
     "Carsten Rockstuhl",
-    "M. Wegener",
-    "T. Sturges"
+    "Martin Wegener",
+    "Thomas Jebb Sturges"
    ],
    "year": 2026,
    "publication_date": "2026-08-17",
-   "venue": null,
-   "url": "https://arxiv.org/abs/2608.16811",
-   "doi": null,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2608.16811",
+   "doi": "10.48550/arxiv.2608.16811",
    "arxiv": "2608.16811",
    "cites": [
     "gradient-informed-bayesian-and-interior-point-optimization-f",
     "multiagent-reinforcement-learning-for-discrete-optimization-"
    ],
    "sources": [
-    "semanticscholar"
+    "openalex"
    ],
    "self_citation": false,
    "first_seen": "2026-08-17",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-02",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2608.16811",
    "keys": [
     "arxiv:2608.16811",
@@ -773,7 +930,7 @@
    "self_citation": false,
    "first_seen": "2026-08-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1002/nap2.70242",
    "keys": [
     "doi:10.1002/nap2.70242",
@@ -801,7 +958,7 @@
    "self_citation": false,
    "first_seen": "2026-07-27",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.3390/opt7040054",
    "keys": [
     "doi:10.3390/opt7040054",
@@ -828,7 +985,7 @@
    "self_citation": false,
    "first_seen": "2026-07-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2607.23529",
    "keys": [
     "arxiv:2607.23529",
@@ -844,7 +1001,7 @@
     "Esra Özkan Zayim"
    ],
    "year": 2026,
-   "publication_date": "2026-07-13",
+   "publication_date": "2026-08-11",
    "venue": "Physical review. E",
    "url": "https://doi.org/10.1103/kmw2-2tx1",
    "doi": "10.1103/kmw2-2tx1",
@@ -858,7 +1015,7 @@
    "self_citation": false,
    "first_seen": "2026-07-13",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1103/kmw2-2tx1",
    "keys": [
     "doi:10.1103/kmw2-2tx1",
@@ -888,7 +1045,7 @@
    "self_citation": false,
    "first_seen": "2026-07-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1016/j.measurement.2026.122446",
    "keys": [
     "doi:10.1016/j.measurement.2026.122446",
@@ -927,10 +1084,11 @@
    "self_citation": true,
    "first_seen": "2026-07-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1109/sum69529.2026.11660109",
    "keys": [
     "doi:10.1109/sum69529.2026.11660109",
+    "doi:10.1117/12.3115781",
     "title:gdsfactoryanopensourcepythonlibraryforchipdesignandsimulation"
    ]
   },
@@ -990,7 +1148,7 @@
    "self_citation": false,
    "first_seen": "2026-06-23",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1038/s41598-026-52039-z",
    "keys": [
     "doi:10.1038/s41598-026-52039-z",
@@ -1051,7 +1209,7 @@
    "self_citation": false,
    "first_seen": "2026-06-09",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1021/acs.jpca.6c02377",
    "keys": [
     "doi:10.1021/acs.jpca.6c02377",
@@ -1068,14 +1226,15 @@
     "Bodo Rosenhahn"
    ],
    "year": 2026,
-   "publication_date": "2026-06-01",
+   "publication_date": "2026-06-15",
    "venue": "Optics Express",
    "url": "https://doi.org/10.1364/oe.600198",
    "doi": "10.1364/oe.600198",
    "arxiv": null,
    "cites": [
     "quantized-inverse-design-for-photonic-integrated-circuits",
-    "fdtdx-high-performance-open-source-fdtd-simulation-with-auto"
+    "fdtdx-high-performance-open-source-fdtd-simulation-with-auto",
+    "a-flexible-framework-for-large-scale-fdtd-simulations-open-s"
    ],
    "sources": [
     "openalex"
@@ -1083,7 +1242,7 @@
    "self_citation": true,
    "first_seen": "2026-06-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1364/oe.600198",
    "keys": [
     "doi:10.1364/oe.600198",
@@ -1177,7 +1336,7 @@
    "self_citation": false,
    "first_seen": "2026-05-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1002/lpor.71350",
    "keys": [
     "doi:10.1002/lpor.71350",
@@ -1210,7 +1369,7 @@
    "self_citation": true,
    "first_seen": "2026-03-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2603.24027",
    "keys": [
     "arxiv:2603.24027",
@@ -1246,7 +1405,7 @@
    "self_citation": true,
    "first_seen": "2026-03-04",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1117/12.3079578",
    "keys": [
     "doi:10.1117/12.3079578",
@@ -1274,7 +1433,7 @@
    "self_citation": false,
    "first_seen": "2026-03-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1007/s11082-026-08736-0",
    "keys": [
     "doi:10.1007/s11082-026-08736-0",
@@ -1306,7 +1465,7 @@
    "self_citation": false,
    "first_seen": "2026-02-21",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2602.18666",
    "keys": [
     "arxiv:2602.18666",
@@ -1369,7 +1528,7 @@
    "self_citation": false,
    "first_seen": "2026-02-05",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1109/acdsa67686.2026.11467920",
    "keys": [
     "arxiv:2604.00132",
@@ -1405,7 +1564,7 @@
    "self_citation": false,
    "first_seen": "2026-02-03",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1002/lpor.71486",
    "keys": [
     "arxiv:2602.03142",
@@ -1438,7 +1597,7 @@
    "self_citation": true,
    "first_seen": "2026-01-13",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.21105/joss.08912",
    "keys": [
     "doi:10.21105/joss.08912",
@@ -1469,7 +1628,7 @@
    "self_citation": false,
    "first_seen": "2026-01-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1109/jmmct.2026.3708995",
    "keys": [
     "doi:10.1109/jmmct.2026.3708995",
@@ -1503,7 +1662,7 @@
    "self_citation": false,
    "first_seen": "2026-01-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.29026/oes.2026.260058",
    "keys": [
     "doi:10.29026/oes.2026.260058",
@@ -1563,7 +1722,7 @@
    "self_citation": false,
    "first_seen": "2025-12-17",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2512.15694",
    "keys": [
     "arxiv:2512.15694",
@@ -1573,7 +1732,7 @@
   {
    "title": "PyMieDiff: A differentiable Mie scattering library",
    "authors": [
-    "Oscar Jackson",
+    "Oscar K. C. Jackson",
     "Simone De Liberato",
     "Otto L. Muskens",
     "Peter R. Wiecha"
@@ -1593,7 +1752,7 @@
    "self_citation": false,
    "first_seen": "2025-12-09",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1063/5.0316814",
    "keys": [
     "arxiv:2512.08614",
@@ -1604,26 +1763,26 @@
   {
    "title": "Ensemble-Based Global Search Framework for the Design Optimization of Fabrication-Constrained Freeform Devices",
    "authors": [
-    "S. Min",
-    "Junhyung Park",
+    "Seokhwan Min",
+    "Park, Junhyung",
     "Jonghwa Shin"
    ],
    "year": 2025,
    "publication_date": "2025-11-07",
-   "venue": null,
-   "url": "https://arxiv.org/abs/2511.05041",
-   "doi": null,
+   "venue": "arXiv (Cornell University)",
+   "url": "https://doi.org/10.48550/arxiv.2511.05041",
+   "doi": "10.48550/arxiv.2511.05041",
    "arxiv": "2511.05041",
    "cites": [
     "quantized-inverse-design-for-photonic-integrated-circuits"
    ],
    "sources": [
-    "semanticscholar"
+    "openalex"
    ],
    "self_citation": false,
    "first_seen": "2025-11-07",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-02",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2511.05041",
    "keys": [
     "arxiv:2511.05041",
@@ -1638,7 +1797,7 @@
     "Ronald M. Reano"
    ],
    "year": 2025,
-   "publication_date": "2025-09-23",
+   "publication_date": "2025-10-06",
    "venue": "Optics Express",
    "url": "https://doi.org/10.1364/oe.568166",
    "doi": "10.1364/oe.568166",
@@ -1652,7 +1811,7 @@
    "self_citation": false,
    "first_seen": "2025-09-23",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1364/oe.568166",
    "keys": [
     "doi:10.1364/oe.568166",
@@ -1668,7 +1827,7 @@
     "Zin Lin"
    ],
    "year": 2026,
-   "publication_date": "2026-01-08",
+   "publication_date": "2026-01-28",
    "venue": "Journal of the Optical Society of America B",
    "url": "https://doi.org/10.1364/josab.577452",
    "doi": "10.1364/josab.577452",
@@ -1682,7 +1841,7 @@
    "self_citation": false,
    "first_seen": "2025-08-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1364/josab.577452",
    "keys": [
     "arxiv:2508.19436",
@@ -1711,7 +1870,7 @@
    "self_citation": false,
    "first_seen": "2025-08-25",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1063/5.0283167",
    "keys": [
     "arxiv:2508.20487",
@@ -1746,7 +1905,7 @@
    "self_citation": false,
    "first_seen": "2025-08-14",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1515/nanoph-2025-0507",
    "keys": [
     "arxiv:2508.10277",
@@ -1775,7 +1934,7 @@
    "self_citation": false,
    "first_seen": "2025-07-13",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1109/ap-s/cnc-usnc-ursi55537.2025.11266615",
    "keys": [
     "doi:10.1109/ap-s/cnc-usnc-ursi55537.2025.11266615",
@@ -1804,7 +1963,7 @@
    "self_citation": false,
    "first_seen": "2025-07-01",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1002/adom.202502062",
    "keys": [
     "arxiv:2507.00546",
@@ -1904,7 +2063,7 @@
    "self_citation": false,
    "first_seen": "2025-05-14",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.21468/scipostphyscodeb.60",
    "keys": [
     "arxiv:2505.09545",
@@ -1940,7 +2099,7 @@
    "self_citation": true,
    "first_seen": "2025-03-19",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1117/12.3053078",
    "keys": [
     "doi:10.1117/12.3053078",
@@ -1970,7 +2129,7 @@
    "self_citation": false,
    "first_seen": "2025-02-26",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1109/tap.2025.3590211",
    "keys": [
     "arxiv:2502.19352",
@@ -2005,7 +2164,7 @@
    "self_citation": true,
    "first_seen": "2024-12-16",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "doi:10.1117/12.3052639",
    "keys": [
     "arxiv:2412.12360",
@@ -2036,7 +2195,7 @@
    "self_citation": false,
    "first_seen": "2024-12-03",
    "first_seen_estimated": true,
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "uid": "arxiv:2412.02275",
    "keys": [
     "arxiv:2412.02275",
