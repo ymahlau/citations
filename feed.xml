@@ -3,20 +3,27 @@
   <title>New citations of Yannik Mahlau</title>
   <link href="https://ymahlau.github.io/citations/"/>
   <id>https://ymahlau.github.io/citations/</id>
-  <updated>2026-11-23T16:05:10Z</updated>
+  <updated>2026-11-30T17:01:31Z</updated>
+  <entry>
+    <title>Resonant nanophotonics with time-varying metamaterials</title>
+    <link href="https://doi.org/10.5445/ir/1000199193"/>
+    <id>https://ymahlau.github.io/citations/#doi:10.5445/ir/1000199193</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Puneet Garg. Repository KITopen (Karlsruhe Institute of Technology) 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
+  </entry>
   <entry>
     <title>Lesion-Aware Explainable AI for Diabetic Retinopathy Grading from Fundus Images</title>
     <link href="https://doi.org/10.48550/arxiv.2611.19550"/>
     <id>https://ymahlau.github.io/citations/#arxiv:2611.19550</id>
     <updated>2026-11-23T00:00:00Z</updated>
-    <summary>Trường Thịnh Nguyễn, Nguyen Hai Phong, Truong Thanh Hung Nguyen, Giang Son Tran, Hung Cao. arXiv (Cornell University) 2026. Cites: Fidelity of Ensemble Aggregation for Saliency Map Explanations using Bayesian Optimization Techniques</summary>
+    <summary>Trường Thịnh Nguyễn, Nguyen Hai Phong, Truong Thanh Hung Nguyen, Giang Son Tran, Hung Cao. arXiv 2026. Cites: Fidelity of Ensemble Aggregation for Saliency Map Explanations using Bayesian Optimization Techniques</summary>
   </entry>
   <entry>
     <title>Colloidal 2D WS2 nanosheets exhibiting high-purity single photon emission</title>
     <link href="https://doi.org/10.48550/arxiv.2611.06144"/>
     <id>https://ymahlau.github.io/citations/#arxiv:2611.06144</id>
     <updated>2026-11-23T00:00:00Z</updated>
-    <summary>Markus Xemaire, Jakob Keck, Marco Kögel, Marc Brecht, Jannik C. Meyer, Alfred Johann Meixner. arXiv (Cornell University) 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
+    <summary>Markus Xemaire, Jakob Keck, Marco Kögel, Marc Brecht, Jannik C. Meyer, Alfred Johann Meixner. arXiv 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
   </entry>
   <entry>
     <title>End-to-End Physical Design Automation Flow for Yield-Optimized Inverse-Designed Large-Scale Electronic-Photonic Integrated Circuits</title>
@@ -44,7 +51,7 @@
     <link href="https://doi.org/10.1016/j.matdes.2026.117525"/>
     <id>https://ymahlau.github.io/citations/#doi:10.1016/j.matdes.2026.117525</id>
     <updated>2026-11-16T00:00:00Z</updated>
-    <summary>Kyungmin Kim, JUNSEO HAN, Changkyun Lee, Seunghyun Lee, Chanik Kang, Haejun Chung. Materials &amp; Design 2026. Cites: Quantized Inverse Design for Photonic Integrated Circuits</summary>
+    <summary>Kyungmin Kim, Junseo Han, Changkyun Lee, Seunghyun Lee, Chanik Kang, Haejun Chung. Materials &amp; Design 2026. Cites: Quantized Inverse Design for Photonic Integrated Circuits</summary>
   </entry>
   <entry>
     <title>A Quantum Recurrent Neural Network-Based Community Detection Framework for,Scalable Influence Maximization in Dynamic Online Social Networks</title>
@@ -65,7 +72,7 @@
     <link href="https://doi.org/10.1145/3862639"/>
     <id>https://ymahlau.github.io/citations/#doi:10.1145/3862639</id>
     <updated>2026-11-09T00:00:00Z</updated>
-    <summary>A. Abdur Rahman Akib, Eunso Shin, Jonathan Rogers, Jonathan Wierer, Stanley S. Cheung. ACM Transactions on Design Automation of Electronic Systems 2026. Cites: GDSFactory: An Open-Source Python Library for Chip Design and Simulation</summary>
+    <summary>A. Abdur Rahman Akib, Eunso Shin, Jonathan Rogers, Jonathan J. Wierer, Stanley S. Cheung. ACM Transactions on Design Automation of Electronic Systems 2026. Cites: GDSFactory: An Open-Source Python Library for Chip Design and Simulation</summary>
   </entry>
   <entry>
     <title>Roadmap on solar energy plasmonics</title>
@@ -79,14 +86,14 @@
     <link href="https://doi.org/10.48550/arxiv.2609.30039"/>
     <id>https://ymahlau.github.io/citations/#arxiv:2609.30039</id>
     <updated>2026-11-09T00:00:00Z</updated>
-    <summary>Hyoseok Park, 박연상. arXiv (Cornell University) 2026. Cites: A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures; Numerical field optimization for enhanced efficiency in time-reversible gradient computation of open-source GPU-accelerated FDTD simulations</summary>
+    <summary>Hyoseok Park, 박연상. arXiv 2026. Cites: A flexible framework for large-scale FDTD simulations: open-source inverse design for 3D nanostructures; Numerical field optimization for enhanced efficiency in time-reversible gradient computation of open-source GPU-accelerated FDTD simulations</summary>
   </entry>
   <entry>
     <title>Spectro-temporal shaping of broadband optical wavepackets via programmable on-chip photonics</title>
     <link href="https://doi.org/10.48550/arxiv.2609.07934"/>
     <id>https://ymahlau.github.io/citations/#arxiv:2609.07934</id>
     <updated>2026-11-09T00:00:00Z</updated>
-    <summary>Bruno Pessoa Chaves, Jérémy Saucourt, Van Thuy Hoang, Alexis Bougaud, Yassin Boussafa, Erwan Ferrandon. arXiv (Cornell University) 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
+    <summary>Bruno Pessoa Chaves, Jérémy Saucourt, Van Thuy Hoang, Alexis Bougaud, Yassin Boussafa, Erwan Ferrandon. arXiv 2026. Cites: Roadmap on 5D Photonics for nano and beyond</summary>
   </entry>
   <entry>
     <title>Smart Electro-Optic Polymers and Their Applications</title>
